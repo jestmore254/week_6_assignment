@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Morgan Jestmore News Updates</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Morgan Jestmore News Updates</h1>
+    <button id="themeToggle" type="button" aria-pressed="false">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- NEWS SECTION -->
+    <section id="newsSection" aria-label="Latest news">
+      <h2>📰 Latest News</h2>
+
+      <article class="news-card" aria-labelledby="n1-title">
+        <h3 id="n1-title">Kenya Records Economic Growth</h3>
+        <p class="summary">Kenya’s economy expanded — summary of the story shown here.</p>
+        <p class="full-article" aria-hidden="true">
+          Full article: Detailed information about the economic growth, sectors that led growth,
+          government statements, and outlook.
+        </p>
+        <button class="readMoreBtn" type="button">Read More</button>
+      </article>
+
+      <article class="news-card" aria-labelledby="n2-title">
+        <h3 id="n2-title">Ghana Launches New Digital Tax</h3>
+        <p class="summary">Short intro of the tax reform and its intended effects.</p>
+        <p class="full-article" aria-hidden="true">
+          Full article: Details about the digital tax, stakeholders reactions, implementation timeline,
+          and how businesses should prepare.
+        </p>
+        <button class="readMoreBtn" type="button">Read More</button>
+      </article>
+
+    </section>
+
+    <!-- SUBSCRIPTION FORM -->
+    <section id="formSection" aria-label="Subscription form">
+      <h2>📩 Subscribe for Updates</h2>
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" />
+          <small class="error" id="nameError" aria-live="polite"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" />
+          <small class="error" id="emailError" aria-live="polite"></small>
+        </div>
+
+        <button type="submit">Subscribe</button>
+        <p id="formSuccess" class="success" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Morgan Jestmore News Updates | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
